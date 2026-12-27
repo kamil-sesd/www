@@ -197,3 +197,23 @@ margin-bottom: 5px;
     
   }
 }
+
+
+
+/* 1.1 loader */
+
+.hidden_class {
+  animation: hide_loading_element_effect 1.1s;
+  animation-fill-mode: forwards;
+}
+
+@keyframes hide_loading_element_effect {
+  100% {
+      
+      visibility: hidden;
+      
+      
+  }
+
+
+}
