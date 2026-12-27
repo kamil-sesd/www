@@ -85,6 +85,84 @@ color: #548A8C;
 
 </style>
 
+
+
+
+<style>
+  @keyframes  move_loader {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    50% {
+        transform: rotate(180deg);
+    }
+
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+</style>
+
+<div id="div_loader"  style="position: fixed;
+z-index: 1199;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+display: flex;
+justify-content: center; 
+ align-items: center;
+background-color:black;
+background-size:100%;">
+
+<div >
+
+
+<div style="
+    width: 50px;
+    height: 50px;
+    padding: 40px;
+    border: 22px dashed cadetblue;
+    border-radius: 50%;
+    animation: move_loader 2.9s infinite;
+">
+
+</div>
+
+
+
+
+</div>
+
+</div>
+
+<script>
+  document.getElementById("enter").click();
+</script>
+
+<script>
+window.addEventListener("load", function () {
+    const loader_ele = document.getElementById("div_loader");
+    loader_ele.className += " hidden_class"; 
+});
+
+
+/* setTimeout(
+  function() {
+    const loader_ele = document.getElementById("div_loader");
+     loader_ele.className += " hidden_class"; 
+    
+    }
+     ,
+      1400) */
+
+      
+
+</script> 
+
+
 <section id='article' class="basic_screen_style" style=
 "
  background-color:transparent;
